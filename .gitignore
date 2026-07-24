@@ -1,3 +1,10 @@
 .DS_Store
 .build/
 *.log
+
+# Local credentials or UI session artifacts must never be published
+.env
+.env.*
+auth.json
+*.cookies
+*.session

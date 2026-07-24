@@ -1,4 +1,4 @@
 interface:
   display_name: "WorkBuddy Daily Check-in"
-  short_description: "Safely claim the daily WorkBuddy reward on macOS"
-  default_prompt: "Use $workbuddy-daily-checkin to safely check and claim today’s WorkBuddy reward."
+  short_description: "一条指令安全检查并领取 macOS WorkBuddy 每日积分"
+  default_prompt: "Use $workbuddy-daily-checkin to check today’s WorkBuddy reward, claim it only when needed, and verify the result."

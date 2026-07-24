@@ -6,6 +6,21 @@
 [English](README.md) · [安全说明](SECURITY.md) ·
 [贡献指南](CONTRIBUTING.md)
 
+## 适合谁
+
+- 已在 macOS 登录腾讯 WorkBuddy 的用户。
+- 正在使用 Codex 或其他具备 Computer Use 能力的本地 Agent，希望用一句稳定指令领取每日积分的人。
+- 不想安装后台小工具、不想保存凭证，也不接受盲目按坐标点击的人。
+
+它不是登录机器人、验证码绕过工具、Windows 自动化或通用 WorkBuddy 点击器。遇到未登录、
+验证页面或陌生界面时，Skill 会停止并把控制权交还给你。
+
+## 一次请求会做什么
+
+你只需要向 Agent 提出一次请求。它会先检查今天的领取状态，只在确实需要时点击严格匹配的
+每日领取按钮，并再次读取界面确认“今日已领”。你可以手动调用，也可以让自己的 Automation
+按所需时间调用。
+
 ## 为什么做成 Skill
 
 “如何签到”适合沉淀成可复用 Skill；“几点运行”属于每个人的 Agent 或 Automation。
@@ -24,12 +39,13 @@ Skill 会指导 Agent：
 下载仓库后执行：
 
 ```bash
+git clone https://github.com/zoeyliew192/workbuddy-daily-checkin.git
 mkdir -p ~/.agents/skills
-cp -R skills/workbuddy-daily-checkin ~/.agents/skills/
+cp -R workbuddy-daily-checkin/skills/workbuddy-daily-checkin ~/.agents/skills/
 ```
 
-第一条命令创建个人 Skill 标准目录，第二条只复制 Skill 本体；不会安装后台程序或创建
-定时任务。
+第一条命令下载公开仓库，第二条创建个人 Skill 标准目录，第三条只复制 Skill 本体；
+不会安装后台程序或创建定时任务。
 
 ## 使用
 
